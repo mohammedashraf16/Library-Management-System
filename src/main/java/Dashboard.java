@@ -51,6 +51,7 @@ public class Dashboard extends javax.swing.JFrame {
         b1.setFont(new java.awt.Font("Segoe UI", 0, 14)); // NOI18N
         b1.setForeground(new java.awt.Color(255, 255, 255));
         b1.setText("BOOKS AVAILABLE");
+        b1.addActionListener(this::b1ActionPerformed);
 
         b2.setBackground(new java.awt.Color(98, 136, 251));
         b2.setFont(new java.awt.Font("Segoe UI", 0, 14)); // NOI18N
@@ -162,6 +163,10 @@ public class Dashboard extends javax.swing.JFrame {
     private void b7ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_b7ActionPerformed
         // TODO add your handling code here:
     }//GEN-LAST:event_b7ActionPerformed
+
+    private void b1ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_b1ActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_b1ActionPerformed
 
     /**
      * @param args the command line arguments
