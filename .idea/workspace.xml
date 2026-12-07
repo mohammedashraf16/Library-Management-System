@@ -4,7 +4,14 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="f9923321-e6a3-436b-bb62-bebb3c898913" name="Changes" comment="fire for books available button to and create a books available frame to show all books available when user click on fetch all data will fetch on the table." />
+    <list default="true" id="f9923321-e6a3-436b-bb62-bebb3c898913" name="Changes" comment="refactor dashboard design.">
+      <change beforePath="$PROJECT_DIR$/src/main/java/Dashboard.form" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/Dashboard.form" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Dashboard.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/Dashboard.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/BooksAvailable.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/BooksAvailable.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/Dashboard.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/Dashboard.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/maven-status/maven-compiler-plugin/compile/default-compile/createdFiles.lst" beforeDir="false" afterPath="$PROJECT_DIR$/target/maven-status/maven-compiler-plugin/compile/default-compile/createdFiles.lst" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/maven-status/maven-compiler-plugin/compile/default-compile/inputFiles.lst" beforeDir="false" afterPath="$PROJECT_DIR$/target/maven-status/maven-compiler-plugin/compile/default-compile/inputFiles.lst" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -136,7 +143,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796605836300</updated>
     </task>
-    <option name="localTasksCounter" value="5" />
+    <task id="LOCAL-00005" summary="refactor dashboard design.">
+      <option name="closed" value="true" />
+      <created>1796605971194</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1796605971194</updated>
+    </task>
+    <option name="localTasksCounter" value="6" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
@@ -144,6 +159,7 @@
     <MESSAGE value="add Project Root Manager" />
     <MESSAGE value="refactor code" />
     <MESSAGE value="fire for books available button to and create a books available frame to show all books available when user click on fetch all data will fetch on the table." />
-    <option name="LAST_COMMIT_MESSAGE" value="fire for books available button to and create a books available frame to show all books available when user click on fetch all data will fetch on the table." />
+    <MESSAGE value="refactor dashboard design." />
+    <option name="LAST_COMMIT_MESSAGE" value="refactor dashboard design." />
   </component>
 </project>
