@@ -4,16 +4,14 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="f9923321-e6a3-436b-bb62-bebb3c898913" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-    </list>
+    <list default="true" id="f9923321-e6a3-436b-bb62-bebb3c898913" name="Changes" comment="fire for books available button to and create a books available frame to show all books available when user click on fetch all data will fetch on the table." />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
   <component name="EmbeddingIndexingInfo">
-    <option name="cachedIndexableFilesCount" value="12" />
+    <option name="cachedIndexableFilesCount" value="15" />
   </component>
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
@@ -130,13 +128,22 @@
       <option name="project" value="LOCAL" />
       <updated>1796588908142</updated>
     </task>
-    <option name="localTasksCounter" value="4" />
+    <task id="LOCAL-00004" summary="fire for books available button to and create a books available frame to show all books available when user click on fetch all data will fetch on the table.">
+      <option name="closed" value="true" />
+      <created>1796605836300</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1796605836300</updated>
+    </task>
+    <option name="localTasksCounter" value="5" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="refactor on code" />
     <MESSAGE value="add Project Root Manager" />
     <MESSAGE value="refactor code" />
-    <option name="LAST_COMMIT_MESSAGE" value="refactor code" />
+    <MESSAGE value="fire for books available button to and create a books available frame to show all books available when user click on fetch all data will fetch on the table." />
+    <option name="LAST_COMMIT_MESSAGE" value="fire for books available button to and create a books available frame to show all books available when user click on fetch all data will fetch on the table." />
   </component>
 </project>

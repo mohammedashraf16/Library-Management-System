@@ -46,6 +46,7 @@ public class Dashboard extends javax.swing.JFrame {
         jLabel1.setHorizontalTextPosition(javax.swing.SwingConstants.CENTER);
 
         jPanel1.setBackground(new java.awt.Color(199, 208, 214));
+        jPanel1.setBorder(new javax.swing.border.SoftBevelBorder(javax.swing.border.BevelBorder.RAISED));
 
         b1.setBackground(new java.awt.Color(98, 136, 251));
         b1.setFont(new java.awt.Font("Segoe UI", 0, 14)); // NOI18N
@@ -66,7 +67,7 @@ public class Dashboard extends javax.swing.JFrame {
         b4.setBackground(new java.awt.Color(98, 136, 251));
         b4.setFont(new java.awt.Font("Segoe UI", 0, 14)); // NOI18N
         b4.setForeground(new java.awt.Color(255, 255, 255));
-        b4.setText("REMOVE BOOKS");
+        b4.setText("STAFF DETAILS");
 
         b5.setBackground(new java.awt.Color(98, 136, 251));
         b5.setFont(new java.awt.Font("Segoe UI", 0, 14)); // NOI18N
