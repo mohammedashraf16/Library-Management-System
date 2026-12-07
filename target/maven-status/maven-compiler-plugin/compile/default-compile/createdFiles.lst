@@ -1,4 +1,5 @@
 com\librarySystem\LibraryManagementSystem.class
 Dashboard.class
 LoginFrame.class
+StaffDetails.class
 BooksAvailable.class

@@ -68,6 +68,7 @@ public class Dashboard extends javax.swing.JFrame {
         b4.setFont(new java.awt.Font("Segoe UI", 0, 14)); // NOI18N
         b4.setForeground(new java.awt.Color(255, 255, 255));
         b4.setText("STAFF DETAILS");
+        b4.addActionListener(this::b4ActionPerformed);
 
         b5.setBackground(new java.awt.Color(98, 136, 251));
         b5.setFont(new java.awt.Font("Segoe UI", 0, 14)); // NOI18N
@@ -170,6 +171,12 @@ public class Dashboard extends javax.swing.JFrame {
         BooksAvailable books = new BooksAvailable();
         books.setVisible(true);
     }//GEN-LAST:event_b1ActionPerformed
+
+    private void b4ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_b4ActionPerformed
+        // TODO add your handling code here:
+        StaffDetails staff = new StaffDetails();
+        staff.setVisible(true);
+    }//GEN-LAST:event_b4ActionPerformed
 
     /**
      * @param args the command line arguments
