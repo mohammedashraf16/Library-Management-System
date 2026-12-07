@@ -166,6 +166,8 @@ public class Dashboard extends javax.swing.JFrame {
 
     private void b1ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_b1ActionPerformed
         // TODO add your handling code here:
+        BooksAvailable books = new BooksAvailable();
+        books.setVisible(true);
     }//GEN-LAST:event_b1ActionPerformed
 
     /**
