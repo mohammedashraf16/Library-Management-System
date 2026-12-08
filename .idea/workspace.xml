@@ -4,7 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="f9923321-e6a3-436b-bb62-bebb3c898913" name="Changes" comment="add components in workspace file.">
+    <list default="true" id="f9923321-e6a3-436b-bb62-bebb3c898913" name="Changes" comment="feat: implement staff insertion using JDBC PreparedStatement">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/Dashboard.form" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/Dashboard.form" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/Dashboard.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/Dashboard.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/target/classes/Dashboard.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/Dashboard.class" afterDir="false" />
@@ -166,7 +167,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796607665787</updated>
     </task>
-    <option name="localTasksCounter" value="8" />
+    <task id="LOCAL-00008" summary="feat: implement staff insertion using JDBC PreparedStatement">
+      <option name="closed" value="true" />
+      <created>1796728884973</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1796728884973</updated>
+    </task>
+    <option name="localTasksCounter" value="9" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
@@ -177,6 +186,7 @@
     <MESSAGE value="refactor dashboard design." />
     <MESSAGE value="feat: add Staff Details screen with staff data table&#10;&#10;Create Staff Details JFrame&#10;&#10;Add JTable to display staff information&#10;&#10;Add button to fetch staff data from MySQL database&#10;&#10;Add Back button to return to Dashboard" />
     <MESSAGE value="add components in workspace file." />
-    <option name="LAST_COMMIT_MESSAGE" value="add components in workspace file." />
+    <MESSAGE value="feat: implement staff insertion using JDBC PreparedStatement" />
+    <option name="LAST_COMMIT_MESSAGE" value="feat: implement staff insertion using JDBC PreparedStatement" />
   </component>
 </project>

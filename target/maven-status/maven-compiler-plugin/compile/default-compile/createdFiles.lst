@@ -1,5 +1,6 @@
 StaffDetails.class
 BooksAvailable.class
+DeleteBook.class
 com\librarySystem\LibraryManagementSystem.class
 Dashboard.class
 LoginFrame.class

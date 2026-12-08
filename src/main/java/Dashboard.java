@@ -64,6 +64,7 @@ public class Dashboard extends javax.swing.JFrame {
         b3.setFont(new java.awt.Font("Segoe UI", 0, 14)); // NOI18N
         b3.setForeground(new java.awt.Color(255, 255, 255));
         b3.setText("REMOVE BOOKS");
+        b3.addActionListener(this::b3ActionPerformed);
 
         b4.setBackground(new java.awt.Color(98, 136, 251));
         b4.setFont(new java.awt.Font("Segoe UI", 0, 14)); // NOI18N
@@ -191,6 +192,12 @@ public class Dashboard extends javax.swing.JFrame {
         AddStaff addStaff = new AddStaff();
         addStaff.setVisible(true);
     }//GEN-LAST:event_b5ActionPerformed
+
+    private void b3ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_b3ActionPerformed
+        // TODO add your handling code here:
+        DeleteBook deleteBook = new DeleteBook();
+        deleteBook.setVisible(true);
+    }//GEN-LAST:event_b3ActionPerformed
 
     /**
      * @param args the command line arguments
