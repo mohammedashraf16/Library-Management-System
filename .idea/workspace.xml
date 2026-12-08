@@ -4,9 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="f9923321-e6a3-436b-bb62-bebb3c898913" name="Changes" comment="feat: implement staff insertion using JDBC PreparedStatement">
+    <list default="true" id="f9923321-e6a3-436b-bb62-bebb3c898913" name="Changes" comment="feat: implement book deletion using JDBC">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Dashboard.form" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/Dashboard.form" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/Dashboard.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/Dashboard.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/target/classes/Dashboard.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/Dashboard.class" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/target/maven-status/maven-compiler-plugin/compile/default-compile/createdFiles.lst" beforeDir="false" afterPath="$PROJECT_DIR$/target/maven-status/maven-compiler-plugin/compile/default-compile/createdFiles.lst" afterDir="false" />
@@ -175,7 +174,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796728884973</updated>
     </task>
-    <option name="localTasksCounter" value="9" />
+    <task id="LOCAL-00009" summary="feat: implement book deletion using JDBC">
+      <option name="closed" value="true" />
+      <created>1796730074788</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1796730074788</updated>
+    </task>
+    <option name="localTasksCounter" value="10" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
@@ -187,6 +194,7 @@
     <MESSAGE value="feat: add Staff Details screen with staff data table&#10;&#10;Create Staff Details JFrame&#10;&#10;Add JTable to display staff information&#10;&#10;Add button to fetch staff data from MySQL database&#10;&#10;Add Back button to return to Dashboard" />
     <MESSAGE value="add components in workspace file." />
     <MESSAGE value="feat: implement staff insertion using JDBC PreparedStatement" />
-    <option name="LAST_COMMIT_MESSAGE" value="feat: implement staff insertion using JDBC PreparedStatement" />
+    <MESSAGE value="feat: implement book deletion using JDBC" />
+    <option name="LAST_COMMIT_MESSAGE" value="feat: implement book deletion using JDBC" />
   </component>
 </project>

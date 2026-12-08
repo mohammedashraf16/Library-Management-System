@@ -3,6 +3,7 @@ BooksAvailable.class
 DeleteBook.class
 com\librarySystem\LibraryManagementSystem.class
 Dashboard.class
+DeleteStaff.class
 LoginFrame.class
 AddBooks.class
 AddStaff.class

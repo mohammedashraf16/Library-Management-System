@@ -163,6 +163,8 @@ public class Dashboard extends javax.swing.JFrame {
 
     private void b6ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_b6ActionPerformed
         // TODO add your handling code here:
+        DeleteStaff deleteStaff = new DeleteStaff();
+        deleteStaff.setVisible(true);
     }//GEN-LAST:event_b6ActionPerformed
 
     private void b7ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_b7ActionPerformed
