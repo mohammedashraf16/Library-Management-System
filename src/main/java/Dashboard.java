@@ -169,6 +169,8 @@ public class Dashboard extends javax.swing.JFrame {
 
     private void b7ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_b7ActionPerformed
         // TODO add your handling code here:
+        EditAdmin edit = new EditAdmin();
+        edit.setVisible(true);
     }//GEN-LAST:event_b7ActionPerformed
 
     private void b1ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_b1ActionPerformed

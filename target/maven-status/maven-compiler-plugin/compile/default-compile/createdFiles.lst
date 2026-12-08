@@ -4,6 +4,7 @@ DeleteBook.class
 com\librarySystem\LibraryManagementSystem.class
 Dashboard.class
 DeleteStaff.class
+EditAdmin.class
 LoginFrame.class
 AddBooks.class
 AddStaff.class
