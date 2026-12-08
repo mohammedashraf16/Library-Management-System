@@ -1,6 +1,7 @@
+StaffDetails.class
+BooksAvailable.class
 com\librarySystem\LibraryManagementSystem.class
 Dashboard.class
 LoginFrame.class
-StaffDetails.class
-BooksAvailable.class
 AddBooks.class
+AddStaff.class
