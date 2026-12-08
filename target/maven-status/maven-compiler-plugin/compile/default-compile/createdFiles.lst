@@ -3,3 +3,4 @@ Dashboard.class
 LoginFrame.class
 StaffDetails.class
 BooksAvailable.class
+AddBooks.class
