@@ -74,7 +74,3 @@ INSERT INTO admin VALUES ('admin', 'Admin', 'admin123', '0000000000');
 | Remove Book | Remove Staff |
 |---|---|
 | ![Remove Book](screenshots/delete-book.png) | ![Remove Staff](screenshots/delete-staff.png) |
-
-## Author
-
-**Mohammed Ashraf** - [GitHub](https://github.com/mohammedashraf16)
