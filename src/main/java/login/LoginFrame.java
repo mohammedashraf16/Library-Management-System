@@ -1,5 +1,7 @@
+package login;
 
-import com.mysql.jdbc.PreparedStatement;
+import dashboard.Dashboard;
+
 import java.sql.Connection;
 import java.sql.DriverManager;
 import java.sql.ResultSet;

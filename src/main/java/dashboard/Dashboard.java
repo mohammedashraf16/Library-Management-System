@@ -1,7 +1,15 @@
-/*
+package dashboard;/*
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
  * Click nbfs://nbhost/SystemFileSystem/Templates/GUIForms/JFrame.java to edit this template
  */
+
+import add_books.AddBooks;
+import add_staff.AddStaff;
+import add_staff.StaffDetails;
+import admin.EditAdmin;
+import available_books.BooksAvailable;
+import delete_books.DeleteBook;
+import delete_staff.DeleteStaff;
 
 /**
  *

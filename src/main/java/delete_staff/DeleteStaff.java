@@ -1,3 +1,4 @@
+package delete_staff;
 
 import java.sql.Connection;
 import java.sql.DriverManager;
