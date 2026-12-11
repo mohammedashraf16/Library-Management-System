@@ -4,28 +4,25 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="f9923321-e6a3-436b-bb62-bebb3c898913" name="Changes" comment="feat: implement admin update functionality using JDBC.">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/AddBooks.form" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/add_books/AddBooks.form" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/AddBooks.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/add_books/AddBooks.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/AddStaff.form" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/add_staff/AddStaff.form" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/AddStaff.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/add_staff/AddStaff.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/BooksAvailable.form" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/available_books/BooksAvailable.form" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/BooksAvailable.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/available_books/BooksAvailable.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Dashboard.form" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/dashboard/Dashboard.form" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Dashboard.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/dashboard/Dashboard.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/DeleteBook.form" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/delete_books/DeleteBook.form" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/DeleteBook.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/delete_books/DeleteBook.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/DeleteStaff.form" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/delete_staff/DeleteStaff.form" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/DeleteStaff.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/delete_staff/DeleteStaff.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/EditAdmin.form" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/admin/EditAdmin.form" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/EditAdmin.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/admin/EditAdmin.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/LoginFrame.form" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/login/LoginFrame.form" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/LoginFrame.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/login/LoginFrame.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/StaffDetails.form" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/add_staff/StaffDetails.form" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/StaffDetails.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/add_staff/StaffDetails.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/Dashboard.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/LoginFrame.class" beforeDir="false" />
+    <list default="true" id="f9923321-e6a3-436b-bb62-bebb3c898913" name="Changes" comment="feat: refactor on structure of project">
+      <change beforePath="$PROJECT_DIR$/src/main/java/add_books/AddBooks.form" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/librarySystem/add_books/AddBooks.form" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/add_books/AddBooks.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/librarySystem/add_books/AddBooks.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/add_staff/AddStaff.form" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/librarySystem/delete_staff/add_staff/AddStaff.form" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/add_staff/AddStaff.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/librarySystem/delete_staff/add_staff/AddStaff.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/add_staff/StaffDetails.form" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/librarySystem/delete_staff/add_staff/StaffDetails.form" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/add_staff/StaffDetails.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/librarySystem/delete_staff/add_staff/StaffDetails.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/admin/EditAdmin.form" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/librarySystem/admin/EditAdmin.form" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/admin/EditAdmin.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/librarySystem/admin/EditAdmin.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/available_books/BooksAvailable.form" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/librarySystem/add_books/available_books/BooksAvailable.form" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/available_books/BooksAvailable.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/librarySystem/add_books/available_books/BooksAvailable.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/dashboard/Dashboard.form" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/librarySystem/dashboard/Dashboard.form" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/dashboard/Dashboard.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/librarySystem/dashboard/Dashboard.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/delete_books/DeleteBook.form" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/librarySystem/add_books/delete_books/DeleteBook.form" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/delete_books/DeleteBook.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/librarySystem/add_books/delete_books/DeleteBook.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/delete_staff/DeleteStaff.form" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/librarySystem/delete_staff/DeleteStaff.form" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/delete_staff/DeleteStaff.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/librarySystem/delete_staff/DeleteStaff.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/login/LoginFrame.form" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/librarySystem/auth/login/LoginFrame.form" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/login/LoginFrame.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/librarySystem/auth/login/LoginFrame.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -78,6 +75,7 @@
     "Application.Dashboard.executor": "Run",
     "Application.LoginFrame.executor": "Run",
     "Application.dashboard.Dashboard.executor": "Run",
+    "Application.login.LoginFrame.executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.MCP Project settings loaded": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
@@ -99,7 +97,7 @@
       <recent name="D:\java_projects\library_management_system\src\main\java\delete_books" />
     </key>
   </component>
-  <component name="RunManager" selected="Application.login.LoginFrame">
+  <component name="RunManager" selected="Application.com.librarySystem.login.LoginFrame">
     <configuration name="Dashboard" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="Dashboard" />
       <module name="library_management_system" />
@@ -107,9 +105,28 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="LoginFrame" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="LoginFrame" />
+    <configuration name="EditAdmin" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.librarySystem.admin.EditAdmin" />
       <module name="library_management_system" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.librarySystem.admin.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="com.librarySystem.login.LoginFrame" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.librarySystem.login.LoginFrame" />
+      <module name="library_management_system" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.librarySystem.login.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
@@ -142,10 +159,11 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.com.librarySystem.login.LoginFrame" />
+        <item itemvalue="Application.EditAdmin" />
         <item itemvalue="Application.login.LoginFrame" />
         <item itemvalue="Application.dashboard.Dashboard" />
         <item itemvalue="Application.Dashboard" />
-        <item itemvalue="Application.LoginFrame" />
       </list>
     </recent_temporary>
   </component>
@@ -252,7 +270,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796735746462</updated>
     </task>
-    <option name="localTasksCounter" value="12" />
+    <task id="LOCAL-00012" summary="feat: refactor on structure of project">
+      <option name="closed" value="true" />
+      <created>1796998844105</created>
+      <option name="number" value="00012" />
+      <option name="presentableId" value="LOCAL-00012" />
+      <option name="project" value="LOCAL" />
+      <updated>1796998844105</updated>
+    </task>
+    <option name="localTasksCounter" value="13" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
@@ -267,6 +293,7 @@
     <MESSAGE value="feat: implement book deletion using JDBC" />
     <MESSAGE value="feat: implement staff deletion using JDBC" />
     <MESSAGE value="feat: implement admin update functionality using JDBC." />
-    <option name="LAST_COMMIT_MESSAGE" value="feat: implement admin update functionality using JDBC." />
+    <MESSAGE value="feat: refactor on structure of project" />
+    <option name="LAST_COMMIT_MESSAGE" value="feat: refactor on structure of project" />
   </component>
 </project>
